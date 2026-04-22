@@ -1,0 +1,45 @@
+# Python
+*.bin
+stego_*.png
+test_*.png
+# Test outputs
+
+Thumbs.db
+.DS_Store
+# OS
+
+*~
+*.swo
+*.swp
+.idea/
+.vscode/
+# IDEs
+
+!out/.gitkeep
+out/*
+# Output folders
+
+*.egg
+.installed.cfg
+*.egg-info/
+wheels/
+var/
+sdist/
+parts/
+lib64/
+lib/
+.eggs/
+eggs/
+downloads/
+dist/
+develop-eggs/
+build/
+ENV/
+venv/
+env/
+.Python
+*.so
+*$py.class
+*.py[cod]
+__pycache__/
+
